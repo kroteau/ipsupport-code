@@ -1,6 +1,6 @@
 {
  "_": "Vendored vocabulary for scripts/gen_risk_dataset.py. Regenerate with scripts/fetch_risk_vocab.py; everything downstream is offline and deterministic.",
- "fetched": "2026-09-21",
+ "fetched": "2026-11-01",
  "sources": [
   {
    "url": "https://codeload.github.com/github/gitignore/tar.gz/refs/heads/main",
